@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bản đồ Thủy Cung</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://api.mapbox.com/mapbox-gl-js/v3.0.1/mapbox-gl.js"></script>
+  <link href="https://api.mapbox.com/mapbox-gl-js/v3.0.1/mapbox-gl.css" rel="stylesheet" />
+</head>
+<body>
+
+  <button class="back-btn" onclick="window.location.href='index.html'">←</button>
+  <div id="map"></div>
+
+  <div id="info-panel">
+    <h3 id="info-title">Chọn một thủy cung</h3>
+    <img id="info-image" src="" alt="Hình ảnh" />
+    <p id="info-desc"></p>
+  </div>
+
+  <script>
+    const DATA_FILE = "data/aquariums.json";
+  </script>
+  <script src="script.js"></script>
+
+</body>
+</html>

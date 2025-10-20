@@ -1,0 +1,20 @@
+[
+  {
+    "name": "London Zoo",
+    "description": "A famous zoo located in Regent's Park, London.",
+    "coordinates": [-0.1536, 51.5353],
+    "image": "images/zoo_london.jpg"
+  },
+  {
+    "name": "Whipsnade Zoo",
+    "description": "One of the UK’s largest zoos, with over 3,000 animals.",
+    "coordinates": [-0.563, 51.842],
+    "image": "images/zoo_whipsnade.jpg"
+  },
+  {
+    "name": "Chessington Zoo",
+    "description": "A zoo and theme park southwest of London.",
+    "coordinates": [-0.3123, 51.3493],
+    "image": "images/zoo_chessington.jpg"
+  }
+]

@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #f5f7fa;
+  color: #333;
+}
+
+/* ========== MENU SCREEN ========== */
+.menu-screen {
+  text-align: center;
+  background: url('images/bg.jpg') center/cover no-repeat;
+}
+
+.menu-screen h1 {
+  color: #ffe600;
+  font-size: 2em;
+  margin-top: 20px;
+}
+
+.menu-option {
+  margin: 20px auto;
+  width: 90%;
+  max-width: 350px;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.menu-option:hover {
+  transform: scale(1.03);
+}
+
+.menu-option img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.menu-option h2 {
+  margin: 10px;
+  color: #00bcd4;
+}
+
+/* ========== MAP ========== */
+#map {
+  width: 100%;
+  height: 60vh;
+}
+
+#info-panel {
+  padding: 0.2px;
+  background: white;
+  border-top: 1px solid #ddd;
+  text-align: center;
+}
+
+#info-panel img {
+  width: 100%;
+  max-width: 300px;
+  height: 20vh;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+/* ========== BACK BUTTON ========== */
+.back-btn {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 1000;
+  background: #ff0000;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 1.2em;
+  cursor: pointer;
+}

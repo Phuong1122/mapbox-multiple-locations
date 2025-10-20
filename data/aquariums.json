@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Thủy cung Times City",
+    "coordinates": [105.862977, 20.992623],
+    "image": "images/aqua_times.jpg",
+    "description": "Thủy cung hiện đại dưới lòng đất đầu tiên tại Việt Nam."
+  },
+  {
+    "name": "Thủy cung Lotte Hà Nội",
+    "coordinates": [105.806658, 21.033222],
+    "image": "images/aqua_lotte.jpg",
+    "description": "Thủy cung trong trung tâm thương mại hiện đại nhất Hà Nội."
+  }
+]
